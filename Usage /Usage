@@ -1,0 +1,1 @@
+sudo python3 arp_spoofer.py -t <TARGET_IP> -r <GATEWAY_IP> [-i INTERFACE] [-d DELAY]
