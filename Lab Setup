@@ -1,0 +1,19 @@
+english:
+
+Set up 3 VMs: Attacker (Kali), Victim (Windows), Router.
+
+Enable IP forwarding on the attacker.
+
+Run the tool. Victim traffic will pass through the attacker.
+
+Stop with Ctrl+C — the tool will restore ARP tables automatically.
+
+العربية:
+
+جهّز 3 أجهزة: المهاجم (كالي)، الضحية (ويندوز)، والراوتر.
+
+فعّل IP Forwarding على المهاجم.
+
+شغّل الأداة، وسيمر ترافيك الضحية عبر المهاجم.
+
+أوقف الأداة بـ Ctrl+C — ستقوم الأداة باستعادة جداول ARP تلقائياً.
