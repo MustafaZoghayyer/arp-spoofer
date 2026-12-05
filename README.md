@@ -36,7 +36,58 @@ A Python-based ARP Spoofing tool built with [Scapy](https://scapy.net/). Perform
 - [Scapy](https://scapy.net/)
 - Linux (or Windows with Npcap)
 - **Root/sudo** privileges / صلاحيات الجذر
+---
 
-Install dependencies:
+## 🚀 Usage / طريقة الاستخدام
+
 ```bash
-pip install -r requirements.txt
+sudo python3 arp_spoofer.py -t <TARGET_IP> -r <GATEWAY_IP> [-i INTERFACE] [-d DELAY]
+
+
+Options / الخيارات
+Flag                                                           Description (EN)                                                      الوصف (AR)
+
+t, -- target-                                                 Victim IP address                                                     عنوان IP الضحية
+
+r, -- router-                                                 Gateway/Router IP                                                      عنوان IP للبوابة
+
+i, -- interface-                                          Network interface (e.g. eth0)                                                واجهة الشبكة
+
+d, -- delay-                                            Delay between packets (default 2s)                                           التأخير بين الحزم
+Example / مثال
+# 1. Enable IP forwarding (Crucial for MITM)
+sudo sysctl -w net.ipv4.ip_forward=1
+
+# 2. Run the attack
+sudo python3 arp_spoofer.py -t 192.168.149.150 -r 192.168.149.2 -i eth0
+🛑 When you press Ctrl+C, the tool will automatically send 10 legitimate ARP replies to the victim and gateway to restore the original network state. Please wait 15 seconds for the restoration to complete.
+
+🧪 Lab Setup / إعداد المختبر
+English:
+
+Set up 3 VMs: Attacker (Kali), Victim (Windows), Router.
+
+Enable IP forwarding on the attacker.
+
+Run the tool. Victim traffic will pass through the attacker.
+
+Stop with Ctrl+C — the tool will restore ARP tables automatically.
+
+العربية:
+
+جهّز 3 أجهزة: المهاجم (كالي)، الضحية (ويندوز)، والراوتر.
+
+فعّل IP Forwarding على المهاجم.
+
+شغّل الأداة، وسيمر ترافيك الضحية عبر المهاجم.
+
+أوقف الأداة بـ Ctrl+C — ستقوم الأداة باستعادة جداول ARP تلقائياً.
+
+📜 License / الترخيص
+MIT License — see LICENSE.
+
+⭐ Contributing / المساهمة
+Pull requests and issues are welcome!
+طلبات السحب والمشاكل مرحّب بها!
+
+*(ملاحظة: إذا كنت لسا ما حطيت قسم الـ Overview والمميزات فوقهم، خبرني وبعطيك إياهم كمان بجزء واحد).*
