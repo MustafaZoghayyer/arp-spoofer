@@ -1,0 +1,6 @@
+
+Flag		                Description (EN)                            الوصف (AR)
+-t,                --target	Victim IP address	                     عنوان IP الضحية
+-r,                --router	Gateway/Router IP                     	عنوان IP للبوابة
+-i, 	        --interface	Network interface (e.g. eth0)                واجهة الشبكة
+-d, 	       --delay	Delay between packets (default 2s)            التأخير بين الحزم
