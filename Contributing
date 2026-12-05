@@ -1,9 +1,0 @@
-
----
-
-### 2️⃣ ملف `requirements.txt`
-
-اضغط **Add file → Create new file**، سميه `requirements.txt`، والصق هاد السطر فقط:
-
-```text
-scapy>=2.5.0
